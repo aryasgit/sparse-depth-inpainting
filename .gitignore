@@ -1,0 +1,8 @@
+checkpoints/
+*.pth
+*.zip
+__pycache__/
+*.pyc
+.DS_Store
+lama/
+Depth-Anything-V2/
