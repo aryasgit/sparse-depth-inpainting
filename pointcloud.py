@@ -3,8 +3,8 @@ import numpy as np
 from PIL import Image
 import os
 
-img = Image.open(os.path.expanduser("~/sparse-depth-inpainting/inputs/image1.jpeg")).convert("RGB")
-depth = Image.open(os.path.expanduser("~/sparse-depth-inpainting/results/image1.png")).convert("L")
+img = Image.open(os.path.expanduser("~/sparse-depth-inpainting/inputs/image3.png")).convert("RGB")
+depth = Image.open(os.path.expanduser("~/sparse-depth-inpainting/results/image3.png")).convert("L")
 
 # Match sizes
 depth = depth.resize((512, 512), Image.LANCZOS)
