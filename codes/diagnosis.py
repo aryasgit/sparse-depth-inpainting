@@ -74,14 +74,14 @@ for i in range(1, 7):
 
     if metrics:
         fig.text(0.5, 0.01,
-            f"MSE: {metrics['MSE']}  |  PSNR: {metrics['PSNR (dB)']} dB  |  "
-            f"SSIM: {metrics['SSIM']}  |  Hole Fill: {metrics['Hole Fill %']}%  |  "
-            f"Hole Pixels: {metrics['Hole Pixels']}",
+            f""
+            f""
+            f"",
             ha='center', fontsize=11, color='darkblue',
             bbox=dict(boxstyle='round', facecolor='lightyellow', alpha=0.8))
 
     plt.tight_layout()
-    out = os.path.join(base, f"results/diagnosis_image{i}.png")
+    out = os.path.join(base, f"results/compare/diagnosis_image{i}.png")
     plt.savefig(out, dpi=120, bbox_inches='tight')
     plt.close()
     print(f"Saved diagnosis_image{i}.png")
@@ -93,4 +93,4 @@ print("-" * 58)
 for r in results_summary:
     print(f"{r['Image']:<10} {r['MSE']:>8} {r['PSNR (dB)']:>10} {r['SSIM']:>8} {r['Hole Fill %']:>8} {r['Hole Pixels']:>10}")
 
-print("\nAll diagnosis figures saved to results/")
+print("\nAll diagnosis figures saved to results/compare/")
